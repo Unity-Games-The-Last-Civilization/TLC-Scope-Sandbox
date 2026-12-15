@@ -1,1 +1,1 @@
-level one
+// Synthetic level one queue compatibility check
